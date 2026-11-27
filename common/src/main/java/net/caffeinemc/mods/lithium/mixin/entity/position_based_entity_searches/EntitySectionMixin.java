@@ -18,21 +18,21 @@ public class EntitySectionMixin {
             at = @At(value = "INVOKE", target = "Lnet/minecraft/world/phys/AABB;intersects(Lnet/minecraft/world/phys/AABB;)Z"))
     private boolean checkPositionContainedInstead(AABB instance, AABB aabb, Operation<Boolean> original,
                                                   @Local(name = "entity") LocalRef<EntityAccess> entity) {
-        if (!(aabb instanceof PositionSearchAABB) || !(entity instanceof Entity)) {
+        if (!(aabb instanceof PositionSearchAABB) || !(entity.get() instanceof Entity)) {
             return original.call(instance, aabb);
         }
 
-        return aabb.contains(((Entity) entity).position());
+        return aabb.contains(((Entity) entity.get()).position());
     }
 
     @WrapOperation(method = "getEntities(Lnet/minecraft/world/level/entity/EntityTypeTest;Lnet/minecraft/world/phys/AABB;Lnet/minecraft/util/AbortableIterationConsumer;)Lnet/minecraft/util/Continuation;",
     at = @At(value = "INVOKE", target = "Lnet/minecraft/world/phys/AABB;intersects(Lnet/minecraft/world/phys/AABB;)Z"))
     private boolean checkPositionContainedInsteadTyped(AABB instance, AABB aabb, Operation<Boolean> original,
                                                   @Local(name = "entity") LocalRef<EntityAccess> entity) {
-        if (!(aabb instanceof PositionSearchAABB) || !(entity instanceof Entity)) {
+        if (!(aabb instanceof PositionSearchAABB) || !(entity.get() instanceof Entity)) {
             return original.call(instance, aabb);
         }
 
-        return aabb.contains(((Entity) entity).position());
+        return aabb.contains(((Entity) entity.get()).position());
     }
 }
