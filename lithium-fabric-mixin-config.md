@@ -391,6 +391,10 @@ Use more restrictive entity search for ones that depend on coordinate position n
 (default: `true`)  
 Use position entity search for explosions
   
+### `mixin.entity.position_based_entity_searches.nearest_attackable_target`
+(default: `true`)  
+Use position entity search for NearestAttackableTargetGoal
+  
 ### `mixin.entity.projectile_projectile_collisions`
 (default: `true`)  
 Optimize huge stacks of projectiles (e.g. 1000+ ender pearls in a single statis chamber) by skipping projectile-projectile collision checks for projectile types that are unable to collide with each other, e.g. ender pearls never collide with ender pearls.  
