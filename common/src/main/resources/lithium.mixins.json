@@ -149,7 +149,7 @@
     "entity.inactive_navigations.ServerLevelMixin",
     "entity.position_based_entity_searches.EntitySectionMixin",
     "entity.position_based_entity_searches.EntitySectionStorageMixin",
-    "entity.position_based_entity_searches.explosion.ServerExplosionMixin",
+    "entity.position_based_entity_searches.explosions.ServerExplosionMixin",
     "entity.position_based_entity_searches.nearest_attackable_target.NearestAttackableTargetGoalMixin",
     "entity.projectile_projectile_collisions.AbstractArrowMixin",
     "entity.projectile_projectile_collisions.AbstractHurtingProjectileMixin",

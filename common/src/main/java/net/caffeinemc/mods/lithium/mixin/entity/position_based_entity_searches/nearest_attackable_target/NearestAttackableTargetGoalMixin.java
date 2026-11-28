@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.At;
 public class NearestAttackableTargetGoalMixin {
     @WrapOperation(method = "findTarget", at = @At(value = "INVOKE",
             target = "Lnet/minecraft/world/entity/ai/goal/target/NearestAttackableTargetGoal;getTargetSearchArea(D)Lnet/minecraft/world/phys/AABB;"))
-    private AABB getTargetSearchArea(NearestAttackableTargetGoal instance, double followDistance, Operation<AABB> original) {
+    private AABB getTargetSearchArea(NearestAttackableTargetGoal<?> instance, double followDistance, Operation<AABB> original) {
         /*[[Vanilla Copy]] Everything that passes the TargetCondition test later must make it through this
         * Target conditions picks the max of 2 or the follow distance modified by the visibility to test distance.
         */

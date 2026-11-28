@@ -387,7 +387,7 @@ Requirements:
 (default: `true`)  
 Use more restrictive entity search for ones that depend on coordinate position not AABB intersection
   
-### `mixin.entity.position_based_entity_searches.explosion`
+### `mixin.entity.position_based_entity_searches.explosions`
 (default: `true`)  
 Use position entity search for explosions
   

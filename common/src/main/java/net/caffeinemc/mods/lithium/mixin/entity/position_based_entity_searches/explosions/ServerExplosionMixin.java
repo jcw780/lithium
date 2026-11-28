@@ -1,4 +1,4 @@
-package net.caffeinemc.mods.lithium.mixin.entity.position_based_entity_searches.explosion;
+package net.caffeinemc.mods.lithium.mixin.entity.position_based_entity_searches.explosions;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
