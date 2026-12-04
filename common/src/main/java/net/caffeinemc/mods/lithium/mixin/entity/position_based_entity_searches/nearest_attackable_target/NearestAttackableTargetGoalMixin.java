@@ -3,6 +3,7 @@ package net.caffeinemc.mods.lithium.mixin.entity.position_based_entity_searches.
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import net.caffeinemc.mods.lithium.common.entity.shrinkable_entity_searches.PositionSearchAABB;
+import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.phys.AABB;
 import org.spongepowered.asm.mixin.Mixin;
@@ -21,12 +22,14 @@ public class NearestAttackableTargetGoalMixin {
             return original.call(instance, followDistance);
         }
 
-        double xMin = instance.mob.getX() - followDistance - 1E-7;
-        double xMax = instance.mob.getX() + followDistance + 1E-7;
-        double yMin = instance.mob.getY() - followDistance - 1E-7;
-        double yMax = instance.mob.getY() + followDistance + 1E-7;
-        double zMin = instance.mob.getZ() - followDistance - 1E-7;
-        double zMax = instance.mob.getZ() + followDistance + 1E-7;
+        final Mob mob = ((TargetGoalAccessor) instance).getMob();
+
+        double xMin = mob.getX() - followDistance - 1E-7;
+        double xMax = mob.getX() + followDistance + 1E-7;
+        double yMin = mob.getY() - followDistance - 1E-7;
+        double yMax = mob.getY() + followDistance + 1E-7;
+        double zMin = mob.getZ() - followDistance - 1E-7;
+        double zMax = mob.getZ() + followDistance + 1E-7;
 
         return new PositionSearchAABB(xMin, yMin, zMin, xMax, yMax, zMax);
     }
