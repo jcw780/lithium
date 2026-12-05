@@ -1,4 +1,4 @@
-package net.caffeinemc.mods.lithium.common.entity.shrinkable_entity_searches;
+package net.caffeinemc.mods.lithium.common.entity.position_based_entity_searches;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.phys.AABB;
