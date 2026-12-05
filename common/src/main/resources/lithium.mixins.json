@@ -150,6 +150,7 @@
     "entity.position_based_entity_searches.EntitySectionMixin",
     "entity.position_based_entity_searches.EntitySectionStorageMixin",
     "entity.position_based_entity_searches.explosions.ServerExplosionMixin",
+    "entity.position_based_entity_searches.firework_rocket_explosions.FireworkRocketEntityMixin",
     "entity.position_based_entity_searches.nearest_attackable_target.NearestAttackableTargetGoalMixin",
     "entity.position_based_entity_searches.nearest_attackable_target.TargetGoalAccessor",
     "entity.projectile_projectile_collisions.AbstractArrowMixin",

@@ -391,6 +391,10 @@ Use more restrictive entity search for ones that depend on coordinate position n
 (default: `true`)  
 Use position entity search for explosions
   
+### `mixin.entity.position_based_entity_searches.firework_rocket_explosions`
+(default: `true`)  
+Use position entity search for firework rocket explosions
+  
 ### `mixin.entity.position_based_entity_searches.nearest_attackable_target`
 (default: `true`)  
 Use position entity search for NearestAttackableTargetGoal
